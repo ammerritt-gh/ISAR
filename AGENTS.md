@@ -356,3 +356,12 @@ review item.
 - 2026-11-04 · floor: operator: "Measurements must be targeted, well-scoped with a clear purpose, and well-bounded." (replaces the 2026-11-01 "built and landed, not measured" line)
 - 2026-11-04 · floor: operator: in a design discussion, one consolidated message per turn, sent after the partner's answer is back.
 - 2026-10-31 · floor: acs-job disposition of a P1 finding needs --evidence <artifact hex id, 8+ hex>, never a file path; it refuses otherwise.
+
+## Declarations
+
+Read by the acs runtime (`acs-job`): the test command land runs, and the Handbook UI set this repository marks.
+
+```acs
+test-command: "%USERPROFILE%\AppData\Local\micromamba\micromamba.exe" run -n isar python -m pytest -n 16 --dist worksteal
+handbook-sets: ui-professional
+```
